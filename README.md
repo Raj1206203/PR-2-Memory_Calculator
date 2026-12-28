@@ -79,25 +79,29 @@ Student-Management-System/
 
 Enter the student ID and name. The application displays a success message after adding the record.
 
-![Add Student](screenshots/add-student.png)
+![Add Student]<img width="940" height="339" alt="image" src="https://github.com/user-attachments/assets/371fb111-0c39-491a-8ccc-964d2478c4c5" />
+
 
 ### 2. Display and Search Students
 
 Display available student records and search for a particular student using their ID.
 
-![Display and Search Students](screenshots/display-search-student.png)
+![Display and Search Students]<img width="940" height="342" alt="image" src="https://github.com/user-attachments/assets/b08be97b-613f-4e9c-8ecc-7359f7d1d9d2" />
+
 
 ### 3. Remove Student
 
 Enter the ID of the student to remove. Display the remaining records to verify the operation.
 
-![Remove Student](screenshots/remove-student.png)
+![Remove Student]<img width="940" height="294" alt="image" src="https://github.com/user-attachments/assets/39d269aa-af74-4d39-893c-f57985b1c540" />
+
 
 ### 4. Exit Program
 
 Select option 5 to exit the application.
 
-![Exit Program](screenshots/exit-program.png)
+![Exit Program]<img width="940" height="201" alt="image" src="https://github.com/user-attachments/assets/f33f50aa-19a9-4a0d-aa92-9269480aab6e" />
+
 
 ## 📚 Learning Outcomes
 
